@@ -1,0 +1,7 @@
+# Build output
+QuickLaunch.app/
+*.o
+*.swiftmodule
+
+# macOS
+.DS_Store
